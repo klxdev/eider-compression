@@ -22,7 +22,8 @@ Compression for Eider, written in Eider: **deflate** (RFC 1951), **zlib** (RFC 1
 ```toml
 [deps.compression]
 git = "https://github.com/klxdev/eider-compression"
-tag = "v0.7.0"
+tag = "v0.8.0"
+uses = ["io", "clock"]      # what the package uses (`eider add` writes it; first used in streams.ei)
 ```
 
 ```eider
@@ -181,5 +182,5 @@ line (`czip gunzip < x.gz`) that `scripts/interop.sh` drives.
 ## Versions
 
 Before 1.0 the library keeps the MAJOR.MINOR of the Eider toolchain it is built for (`eider =
-"0.7"`); `scripts/version.sh` and eider-lang's `scripts/version.sh check-siblings` verify it.
+"0.8"`); `scripts/version.sh` and eider-lang's `scripts/version.sh check-siblings` verify it.
 See `CHANGELOG.md`.
