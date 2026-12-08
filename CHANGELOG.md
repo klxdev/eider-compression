@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0
+
+For Eider 0.10: the version and the `eider` series move to 0.10 with the toolchain; no source changes.
+
 ## 0.9.0
 
 For Eider 0.9: the version and the `eider` series move to 0.9 with the toolchain; no source changes.
